@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito de Compras</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo-container">
+        <img src="img/logo.jpg" alt="Meraki Wear">
+    </div>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="hombres.html">Hombres</a>
+        <a href="mujeres.html">Mujeres</a>
+        <a href="infantil.html">Infantil</a>
+        <a href="diseños.html">Diseños Personalizados</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="registros.html">Registro</a>
+        <a href="carrito.html">🛒</a>
+       
+    </nav>
+</header>
+
+<!-- CONTENIDO DEL CARRITO -->
+<section class="carrito-section">
+    <h2>🛒 Carrito de Compras</h2>
+
+    <!-- Aquí se cargan los productos -->
+    <div id="lista-carrito" class="contenedor-carrito">
+        <!-- Items se agregan automáticamente desde script.js -->
+    </div>
+
+    <div class="total-box">
+        <h3>Total: <span id="total">$0</span></h3>
+
+        <button class="btn-vaciar" onclick="vaciarCarrito()">Vaciar carrito</button>
+
+        <!-- Funciona correctamente -->
+        <button 
+            class="btn-pagar" 
+            onclick="window.location.href='pago.html'">
+            Proceder al pago
+        </button>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2025 Meraki Wear — Síguenos en redes sociales</p>
+</footer>
+
+<script src="javascript/script.js"></script>
+<script>
+    // Cargar carrito automáticamente al abrir la página
+    cargarCarrito();
+</script>
+
+</body>
+</html>

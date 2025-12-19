@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pago</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="javascript/script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+    <div class="logo-container">
+        <img src="img/logo.jpg" alt="Meraki Wear">
+    </div>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="hombres.html">Hombres</a>
+        <a href="mujeres.html">Mujeres</a>
+        <a href="niños.html">Niños</a>
+        <a href="diseños.html">Diseños Personalizados</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="registros.html">Registro</a>
+        <a href="carrito.html">🛒</a>
+    </nav>
+</header>
+
+<section class="pago-section">
+    <h2>💳 Finalizar Compra</h2>
+
+    <form class="formulario-pago">
+
+        <input type="text" placeholder="Nombre completo" required>
+        <input type="text" placeholder="Dirección" required>
+        <input type="text" placeholder="Ciudad" required>
+        <input type="text" placeholder="Teléfono" required>
+
+        <input type="text" placeholder="Número de tarjeta" required>
+        <input type="text" placeholder="MM/AA" required>
+        <input type="text" placeholder="CVV" required>
+    </form required>
+
+        <button type="button" class="btn-confirmar" onclick="confirmarCompra()">
+            Confirmar compra
+        </button>
+
+    </form>
+</section>
+
+<footer>
+    © 2025 Meraki Wear — Síguenos en redes sociales
+</footer>
+
+</body>
+</html>

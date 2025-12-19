@@ -1,0 +1,320 @@
+/* ------------------------------------ */
+/*            PALETA DE COLORES         */
+/* ------------------------------------ */
+:root {
+    --negro: #8b4a24;
+    --cafe-oscuro: #4b2e18;
+    --cafe: #8b5e3c;
+    --beige: #f5e9d8;
+    --beige-claro: #f7f2ea;
+    --blanco: #ffffff;
+    --texto: #2b1d12;
+}
+
+/* ------------------------------------ */
+/*            ESTILO GLOBAL             */
+/* ------------------------------------ */
+body {
+    margin: 0;
+    padding: 0;
+    background: var(--beige-claro);
+    font-family: "Poppins", sans-serif;
+    color: var(--texto);
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ------------------------------------ */
+/*              HEADER NUEVO            */
+/* ------------------------------------ */
+
+header {
+    width: 100%;
+    background: var(--negro);
+    color: var(--blanco);
+    padding: 40px 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 20;
+}
+
+.logo-container {
+    position: absolute;
+    left: 40px;
+}
+
+.logo-container img {
+    width: 100px;
+    object-fit: contain;
+}
+
+/* MENÚ CENTRADO */
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: var(--beige);
+    font-size: 17px;
+    font-weight: 500;
+    transition: .3s ease;
+}
+
+nav a:hover {
+    color: var(--cafe);
+    transform: scale(1.05);
+}
+
+/* ------------------------------------ */
+/*             SECCIONES                */
+/* ------------------------------------ */
+.section {
+    padding: 100px 40px;
+    max-width: 1200px;
+    margin: auto;
+    background: var(--beige-claro);
+}
+
+.section h2 {
+    color: var(--cafe-oscuro);
+    font-size: 32px;
+}
+
+/* ------------------------------------ */
+/*          IMÁGENES GENERALES          */
+/* ------------------------------------ */
+
+img {
+    width: 70%;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.section img {
+    max-height: 150px;
+    margin: 20px auto;
+    display: block;
+}
+
+/* ------------------------------------ */
+/*             GRID PRODUCTOS           */
+/* ------------------------------------ */
+.productos-grid {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    grid-gap: 25px;
+}
+
+.producto {
+    background: var(--blanco);
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 20px 10px rgba(0,0,0,0.15);
+    text-align: center;
+    transition: transform .3s;
+}
+
+.producto:hover {
+    transform: scale(1.03);
+}
+
+.producto img {
+    height: 160px;
+}
+
+/* BOTÓN AGREGAR */
+.btn-agregar {
+    width: 100%;
+    padding: 10px;
+    background: var(--cafe);
+    color: var(--blanco);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 15px;
+    transition: .3s;
+}
+
+.btn-agregar:hover {
+    background: var(--cafe-oscuro);
+}
+
+/* ------------------------------------ */
+/*               FORMULARIOS            */
+/* ------------------------------------ */
+
+form {
+    background: var(--beige);
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 500px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    background: var(--beige-claro);
+    border: 2px solid var(--cafe);
+    border-radius: 8px;
+}
+
+textarea {
+    height: 100px;
+    resize: none;
+}
+
+form button {
+    width: 100%;
+    padding: 12px;
+    background: var(--cafe);
+    color: var(--blanco);
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+form button:hover {
+    background: var(--cafe-oscuro);
+}
+
+
+
+/* ------------------------------------ */
+/*                FOOTER                */
+/* ------------------------------------ */
+footer {
+    margin-top: 80px;
+    padding: 25px;
+    background: var(--negro);
+    color: var(--beige);
+    text-align: center;
+}
+
+/* ------------------------------------ */
+/*         CARRITO DE COMPRAS           */
+/* ------------------------------------ */
+
+.carrito-section {
+    padding: 130px 20px 50px;
+    background: var(--beige-claro);
+    text-align: center;
+}
+
+.carrito-section h2 {
+    color: var(--cafe-oscuro);
+}
+
+/* Caja del carrito */
+.carrito-lista {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 15px;
+    background: var(--blanco);
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+/* Elementos del carrito */
+#carrito-lista li {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    background: var(--beige);
+    color: var(--texto);
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+.btn-eliminar {
+    background: #b52626;
+    color: white;
+    padding: 5px 9px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn-eliminar:hover {
+    background: #8a1e1e;
+}
+
+.total {
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Botón pagar */
+.btn-pagar {
+    margin-top: 15px;
+    padding: 12px 20px;
+    background: var(--cafe);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 17px;
+    transition: .3s;
+}
+
+.btn-pagar:hover {
+    background: var(--cafe-oscuro);
+}
+
+/* ------------------------------------ */
+/*         FORMULARIO DE PAGO           */
+/* ------------------------------------ */
+.pago-section {
+    padding: 40px;
+    text-align: center;
+}
+
+.formulario-pago {
+    max-width: 650px;
+    margin: auto;
+    padding: 25px;
+    background: var(--blanco);
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.formulario-pago input {
+    width: 48%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 2px solid var(--cafe);
+    background: var(--beige-claro);
+}
+
+.btn-confirmar {
+    width: 100%;
+    padding: 14px;
+    background: var(--cafe);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn-confirmar:hover {
+    background: var(--cafe-oscuro);
+}
